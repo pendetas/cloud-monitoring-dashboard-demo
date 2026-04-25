@@ -1,0 +1,25 @@
+{
+  "accounts": [
+    {
+      "name": "Retail Platform",
+      "access_key": "REPLACE_WITH_YOUR_AWS_ACCESS_KEY",
+      "secret_key": "REPLACE_WITH_YOUR_AWS_SECRET_KEY",
+      "regions": ["ap-southeast-1", "ap-southeast-2"],
+      "account_id": "111122223333"
+    },
+    {
+      "name": "Payments Platform",
+      "access_key": "REPLACE_WITH_YOUR_AWS_ACCESS_KEY",
+      "secret_key": "REPLACE_WITH_YOUR_AWS_SECRET_KEY",
+      "regions": ["ap-southeast-1"],
+      "account_id": "222233334444"
+    },
+    {
+      "name": "Core Services",
+      "access_key": "REPLACE_WITH_YOUR_AWS_ACCESS_KEY",
+      "secret_key": "REPLACE_WITH_YOUR_AWS_SECRET_KEY",
+      "region": "ap-southeast-5",
+      "account_id": "333344445555"
+    }
+  ]
+}

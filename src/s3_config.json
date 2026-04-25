@@ -1,0 +1,10 @@
+{
+    "aws_access_key_id": "REPLACE_WITH_YOUR_S3_ACCESS_KEY",
+    "aws_secret_access_key": "REPLACE_WITH_YOUR_S3_SECRET_KEY",
+    "region": "ap-southeast-1",
+    "bucket": "replace-with-your-s3-bucket",
+    "keys": {
+        "sprint_events": "sprint_events.parquet",
+        "sprints": "sprints.parquet"
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "jira_base_url": "https://your-team.atlassian.net",
+  "users": [
+    {
+      "name": "YOUR_NAME_HERE",
+      "email": "YOUR_EMAIL_HERE",
+      "api_token": "YOUR_API_TOKEN_HERE",
+      "enabled": true
+    }
+  ]
+}

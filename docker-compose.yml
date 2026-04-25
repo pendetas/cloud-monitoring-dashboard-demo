@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  mandrill-cloud-monitoring-dashboard:
+    build: .
+    container_name: mandrill-cloud-monitoring-dashboard
+    ports:
+      - "8050:8050"
+    volumes:
+      # Mount config file for easy updates without rebuilding
+      - ./aws_accounts_config.json:/app/aws_accounts_config.json:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8050/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - mandrill-cloud-monitoring-dashboard-network
+
+networks:
+  mandrill-cloud-monitoring-dashboard-network:
+    driver: bridge 
